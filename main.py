@@ -26,7 +26,7 @@ if __name__ == "__main__":
     args.add_argument("--height", type=int, default=1414, help="Height of page")
     args.add_argument("--margin", type=int, default=100, help="Left margin loc")
     args.add_argument("--title", type=int, default=75, help="Height of page")
-    args.add_argument("--ls", type=int, default=50, help="Line spacing")
+    args.add_argument("--ls", type=int, default=15, help="Line spacing")
     args.add_argument("--lc", choices=COLOURS.keys(), default="blue", help="Line color")
     args.add_argument("--bc", choices=COLOURS.keys(), default="white",help="Background color")
     args.add_argument("--to", type=str, default="template", help="Filename")
@@ -44,5 +44,5 @@ if __name__ == "__main__":
     )
     
     output_format = opts.to + "." + opts.of
-    template.save(opts.to, opts.of)
+    template.save(output_format, opts.of)
     
