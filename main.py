@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw
 COLOURS = {
     "black": (0,0,0),
     "light_black": (64,64,64),
-    "blue": (0,0,255),
+    "blue": (150,180,255),
     "white": (255,255,255),
 }
 
@@ -26,7 +26,7 @@ if __name__ == "__main__":
     args.add_argument("--height", type=int, default=1414, help="Height of page")
     args.add_argument("--margin", type=int, default=100, help="Left margin loc")
     args.add_argument("--title", type=int, default=75, help="Height of page")
-    args.add_argument("--ls", type=int, default=15, help="Line spacing")
+    args.add_argument("--ls", type=int, default=20, help="Line spacing")
     args.add_argument("--lc", choices=COLOURS.keys(), default="blue", help="Line color")
     args.add_argument("--bc", choices=COLOURS.keys(), default="white",help="Background color")
     args.add_argument("--to", type=str, default="template", help="Filename")
