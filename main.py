@@ -29,7 +29,8 @@ if __name__ == "__main__":
     args.add_argument("--ls", type=int, default=50, help="Line spacing")
     args.add_argument("--lc", choices=COLOURS.keys(), default="blue", help="Line color")
     args.add_argument("--bc", choices=COLOURS.keys(), default="white",help="Background color")
-    args.add_argument("--to", type=str, default="template.jpg", help="Filename")
+    args.add_argument("--to", type=str, default="template", help="Filename")
+    args.add_argument("--of", type=str, default="pdf", help="Output Format")
     opts = args.parse_args()
     
     template = create_template(
@@ -42,5 +43,6 @@ if __name__ == "__main__":
         COLOURS[opts.bc],
     )
     
-    template.save(opts.to, 'JPEG')
+    output_format = opts.to + "." + opts.of
+    template.save(opts.to, opts.of)
     
